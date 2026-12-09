@@ -1,7 +1,7 @@
 # Update: 17th November, 2026: 
 
 As of today, ABAP Cloud Developer Trial is no longer available. 
-In January 2026, we will be setting this repo to Private.
+In January 2027, we will be setting this repo to Private.
 
 I know that several of you have contributed content to either the Readme or the FAQs; if you would like long-term, read-only access to this content, then please let me know in the comments.
 
